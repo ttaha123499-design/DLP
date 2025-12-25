@@ -1,0 +1,7 @@
+*.zip
+logs/
+target/
+node_modules/
+.env
+*.pem
+*.key
